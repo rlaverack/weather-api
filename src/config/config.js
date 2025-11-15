@@ -9,6 +9,6 @@ export const config = {
   openWeatherBaseUrl: 'https://api.openweathermap.org/data/2.5',
   rateLimit: {
     windowMs: 60 * 1000, // 1 minute
-    max: 10 // 10 requests per minute
+    max: 20 // 20 requests per minute
   }
 };

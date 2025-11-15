@@ -6,7 +6,7 @@ export const rateLimiter = rateLimit({
   max: config.rateLimit.max,
   message: {
     error: 'Too many requests',
-    message: 'You have exceeded the 10 requests per minute limit. Please try again later.',
+    message: 'You have exceeded the 20 requests per minute limit. Please try again later.',
     retryAfter: 60
   },
   standardHeaders: true, // Return rate limit info in the `RateLimit-*` headers
